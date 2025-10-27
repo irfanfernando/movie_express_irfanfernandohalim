@@ -23,5 +23,6 @@ const movieSchema = new mongoose.Schema(
         timestamps: true,
     }
 );
-const MovieModel = moongoose.model("Movies", movieSchema);
+
+const MovieModel = mongoose.model("movie", movieSchema);
 export default MovieModel;

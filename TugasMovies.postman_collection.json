@@ -1,0 +1,121 @@
+{
+	"info": {
+		"_postman_id": "a698d4fe-53d8-4b9a-a551-1ba2be5028d5",
+		"name": "TugasMovies",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49200618",
+		"_collection_link": "https://irfanfernando-4550908.postman.co/workspace/Irfan-Fernando-Halim's-Workspac~dc875d2d-bead-4d98-8859-aad0cfd621fc/collection/49200618-a698d4fe-53d8-4b9a-a551-1ba2be5028d5?action=share&source=collection_link&creator=49200618"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"judul\": \"2012\",\r\n  \"tahunRilis\": 2010,\r\n  \"sutradara\": \"Christopher Nolan\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/movie",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"movie"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/movie",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"movie"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"sutradara\": \"C. Nolan\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/movie/68ff4cdb899f74cc41e80de6",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"movie",
+						"68ff4cdb899f74cc41e80de6"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"sutradara\": \"C. Nolan\"\r\n}"
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/movie/68ff4cdb899f74cc41e80de6",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"movie",
+						"68ff4cdb899f74cc41e80de6"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
